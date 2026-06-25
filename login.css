@@ -1,0 +1,169 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background-color: #f0f2f5;
+}
+
+.container{
+  display: flex;
+  min-height: 100vh;
+}
+
+/* LEFT SECTION */
+.left-section{
+  width: 58%;
+  background: #f3f3f3;
+  padding: 50px;
+  position: relative;
+  border-right: 1px solid #ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.fb-logo{
+  width: 30px;
+  height: 30px;
+  background: #1877f2;
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: 40px;
+  left: 60px;
+}
+
+.left-content h1{
+  font-size: 80px;
+  line-height: 1.05;
+  color: #111;
+  font-weight: 700;
+}
+
+.left-content h1 span{
+  color: #1877f2;
+}
+
+/* RIGHT SECTION */
+.right-section{
+  width: 42%;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.login-box{
+  width: 100%;
+  max-width: 500px;
+}
+
+.login-box h2{
+  font-size: 36px;
+  margin-bottom: 35px;
+  color: #111;
+}
+
+.login-box form{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-box input{
+  width: 100%;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 14px;
+  font-size: 18px;
+  outline: none;
+}
+
+.login-box input:focus{
+  border-color: #1877f2;
+}
+
+.login-btn{
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 18px;
+  border-radius: 30px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.login-btn:hover{
+  background: #166fe5;
+}
+
+.forgot-link{
+  display: block;
+  text-align: center;
+  margin: 25px 0 40px;
+  color: #111;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+
+
+.create-btn{
+  width: 100%;
+  padding: 18px;
+  background: transparent;
+  border: 2px solid #1877f2;
+  color: #1877f2;
+  border-radius: 30px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.create-btn:hover{
+  background: #eef5ff;
+}
+
+.meta-logo{
+  text-align: center;
+  margin-top: 40px;
+  font-size: 24px;
+  color: #111;
+}
+
+.meta-logo span{
+  color: #1877f2;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px){
+  .container{
+    flex-direction: column;
+  }
+
+  .left-section,
+  .right-section{
+    width: 100%;
+  }
+
+  .left-content h1{
+    font-size: 50px;
+  }
+
+  .login-box h2{
+    font-size: 28px;
+  }
+}
+
+
